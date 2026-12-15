@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import './globals.css';
+import { TimeMachineScroll } from '../components/TimeMachineScroll';
 
 export const metadata: Metadata = {
   title: 'RealEstateOS — NEXORA DEVELOPERS Prototype',
@@ -13,7 +14,10 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className="bg-slate-100 text-slate-900 antialiased">{children}</body>
+      <body className="bg-slate-100 text-slate-900 antialiased">
+        <TimeMachineScroll />
+        {children}
+      </body>
     </html>
   );
 }
